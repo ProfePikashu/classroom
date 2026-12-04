@@ -75,3 +75,13 @@ test("failed synthesis leaves no part files and can be retried", async t=>{
   await assert.rejects(stat(cacheDir),{code:"ENOENT"});
   assert.equal((await runCatalog({catalog:c,cacheDir,generate:true,synthesize:async()=>wav()}))[0].status,"generated");
 });
+
+
+test("editorial draft is not eligible for TTS generation", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const draft = JSON.parse(await readFile(new URL("../tools/pelusita/catalog.draft.json", import.meta.url), "utf8"));
+  assert.equal(draft.entries.length,20);
+  assert.ok(draft.entries.every(x=>x.approved===false));
+  assert.throws(()=>planCatalog(draft));
+  assert.throws(()=>planCatalog({...draft,approved:true}));
+});

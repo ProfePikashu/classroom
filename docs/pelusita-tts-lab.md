@@ -75,3 +75,40 @@ La segunda línea se ejecutará solamente tras aprobar una prueba real. Usa endp
 - Integración Classroom: adaptar say/answer/tutorial render y cancelación a IDs de audio; conservar speechSynthesis opcional o fallback textual. Pruebas de mute, cierre, navegación, errores, autoplay móvil y animación expo/standby; sin audio sobre el stream si el usuario lo desactiva. No alterar seguimiento de asistencia, recuperación, sesión ni permisos.
 - Primero probar con mocks, después localhost con el propietario de la PC, luego staging de API/Storage con fixtures, y recién con autorización explícita integrar y desplegar. Ningún cambio operativo antes de esa aprobación.
 
+
+
+## Contraste adicional con el backend: reglas generales vs. rúbrica real
+
+Se revisó `andyazhtec-backend/app/routers/classroom_recovery_registry.py`: las recuperaciones 1–6 están registradas y `public_recovery_config` devuelve required_correct_answers = len(questions). El frontend `ayrpc2026-recovery.js` usa el valor de esa configuración y muestra requeridos/total. El rollout de clase 6 documenta cinco preguntas y cinco aciertos. Por lo tanto, **no afirmar que todos los recuperatorios son 5/6**: ese valor pertenece a la configuración general de Supabase, no sustituye los requisitos específicos de cada rúbrica. No copiar preguntas ni criterios privados de corrección a Pelusita.
+
+El frontend de recuperación carga tiempo confirmado del servidor y, al ocultar la pestaña, solicita flush de heartbeat, pausa el video y avisa que ese tiempo no cuenta. El tutorial antiguo afirma que vuelve a cero; esa afirmación debe revisarse, no repetirse como regla vigente. No confundir reproducción de recuperatorio con presencia del vivo. El panel en vivo indica que el código registrado no implica estado final inmediato: puede seguir PENDIENTE hasta cierre.
+
+También se revisaron rutas de autenticación/permisos, solicitudes de cambio de datos, bajas por curso y estabilidad del token. Es evidencia de código, no verificación autenticada de disponibilidad actual. No automatizar operaciones académicas por voz.
+
+## Catálogo editorial inicial (20 candidatas, ninguna aprobada)
+
+`tools/pelusita/catalog.draft.json` contiene textos estáticos para revisión docente y deliberadamente es rechazado por el generador. IDs estables, sin usuarios, tokens, rúbricas privadas ni respuestas de examen. Las preguntas equivalentes podrán usar el mismo ID de respuesta después de diseñar el buscador. No publicar ni generar WAV antes de validar contenido y pronunciación. Las preguntas pendientes de evidencia específica (multidispositivo, cortes de Internet, límite temporal de recuperaciones, fechas y reglas del examen final) permanecen fuera de los textos aprobados.
+
+| ID | Intención |
+| --- | --- |
+| classroom.login.identity | ¿Con qué datos ingreso? |
+| classroom.login.invalid | ¿Qué hago si no reconoce mis datos? |
+| classroom.profile.change | ¿Cómo corrijo mis datos? |
+| ayrpc2026.attendance.minimum | ¿Qué porcentaje de presencia necesito? |
+| ayrpc2026.attendance.code | ¿Ingresar el código significa que ya tengo el presente? |
+| ayrpc2026.attendance.counter | ¿Qué hago si el contador no avanza? |
+| ayrpc2026.attendance.review | ¿Qué significa REVISAR? |
+| ayrpc2026.attendance.late | ¿Qué hago si llegué tarde a la clase? |
+| ayrpc2026.recovery.start | ¿Cómo recupero una clase? |
+| ayrpc2026.recovery.visibility | ¿Puedo cambiar de pestaña mientras recupero? |
+| ayrpc2026.recovery.scoring | ¿Cuántas respuestas necesito acertar? |
+| ayrpc2026.recovery.feedback | ¿Cómo sé qué respuesta está incompleta? |
+| ayrpc2026.exam.eligibility | ¿Cuántas clases necesito para rendir? |
+| ayrpc2026.exam.intro | ¿La primera clase es obligatoria para rendir? |
+| classroom.materials | ¿Dónde encuentro las diapositivas y archivos? |
+| classroom.notifications | ¿Dónde veo los avisos? |
+| classroom.community | ¿Dónde puedo hacer consultas fuera de la clase? |
+| classroom.management.withdrawal | ¿Cómo solicito la baja del curso? |
+| classroom.exampro | ¿Dónde rindo el examen? |
+| classroom.management.documents | ¿Dónde encuentro certificados o constancias? |
+
