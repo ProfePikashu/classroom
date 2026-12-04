@@ -1,0 +1,21 @@
+name: Pelusita TTS lab
+on:
+  pull_request:
+    paths:
+      - 'tools/pelusita/**'
+      - 'tests/pelusita-tts-lab.test.mjs'
+      - 'frontend/js/pelusita-v2*'
+      - 'frontend/*.html'
+      - '.github/workflows/test-pelusita-tts-lab.yml'
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/pelusita-tts-lab.test.mjs
+      - run: node tools/pelusita/inventory.mjs > /dev/null
