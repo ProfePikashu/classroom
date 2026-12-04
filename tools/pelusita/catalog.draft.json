@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "approved": false,
+  "entries": [
+    {
+      "id": "classroom.login.identity",
+      "text": "Ingresá al Classroom con el DNI y el usuario de Twitch registrados en tu inscripción. El correo no reemplaza al usuario de Twitch.",
+      "approved": false
+    },
+    {
+      "id": "classroom.login.invalid",
+      "text": "Revisá que el DNI y el usuario de Twitch coincidan con los datos de inscripción. Si el problema continúa, contactá al equipo del curso para revisar tu registro. No vuelvas a inscribirte sin consultar.",
+      "approved": false
+    },
+    {
+      "id": "classroom.profile.change",
+      "text": "Entrá a Mis Datos y utilizá la solicitud de cambio si está disponible. El equipo del curso revisará tu solicitud.",
+      "approved": false
+    },
+    {
+      "id": "ayrpc2026.attendance.minimum",
+      "text": "La configuración de AyRPC 2026 establece un mínimo del setenta y cinco por ciento de presencia. También debés registrar el código de asistencia cuando corresponda.",
+      "approved": false
+    },
+    {
+      "id": "ayrpc2026.attendance.code",
+      "text": "No necesariamente. Registrar el código confirma el check-in. El estado final puede seguir pendiente hasta que se cierre la clase y se valide la asistencia.",
+      "approved": false
+    },
+    {
+      "id": "ayrpc2026.attendance.counter",
+      "text": "Comprobá que estés usando el usuario de Twitch registrado en Classroom. Si detectás una irregularidad, avisale a un moderador durante la transmisión para que pueda revisar el caso.",
+      "approved": false
+    },
+    {
+      "id": "ayrpc2026.attendance.review",
+      "text": "Significa que tu asistencia requiere revisión o regularización. Si hubo una falla técnica, informala al equipo del curso. Si necesitás recuperar, utilizá la opción correspondiente de Classroom.",
+      "approved": false
+    },
+    {
+      "id": "ayrpc2026.attendance.late",
+      "text": "Revisá el estado de asistencia al finalizar la clase. Si no alcanzaste los requisitos y se habilita la recuperación, podés regularizarla mediante el video y el cuestionario.",
+      "approved": false
+    },
+    {
+      "id": "ayrpc2026.recovery.start",
+      "text": "Entrá a Clases de AyRPC 2026, elegí una clase habilitada para recuperar y completá la reproducción válida dentro de Classroom. Cuando alcances el requisito de reproducción, se habilitará el cuestionario.",
+      "approved": false
+    },
+    {
+      "id": "ayrpc2026.recovery.visibility",
+      "text": "Si salís de la pestaña de la clase, la reproducción se pausa y ese tiempo no cuenta como tiempo visto válido. Volvé a la vista de recuperación para continuar.",
+      "approved": false
+    },
+    {
+      "id": "ayrpc2026.recovery.scoring",
+      "text": "La cantidad necesaria depende del cuestionario de cada clase. Classroom muestra el número de respuestas correctas requeridas cuando se habilita la evaluación. Respondé con tus palabras y los conceptos trabajados.",
+      "approved": false
+    },
+    {
+      "id": "ayrpc2026.recovery.feedback",
+      "text": "Después de enviar el cuestionario, revisá la devolución de las respuestas. Cuando el sistema dispone de diagnóstico por conceptos, te indica si la respuesta está incompleta o necesita corrección.",
+      "approved": false
+    },
+    {
+      "id": "ayrpc2026.exam.eligibility",
+      "text": "Para AyRPC 2026, las once clases obligatorias, desde la segunda hasta la duodécima, deben estar validadas como presentes o recuperadas. Consultá tu condición académica en Classroom.",
+      "approved": false
+    },
+    {
+      "id": "ayrpc2026.exam.intro",
+      "text": "La clase de presentación e introducción es opcional para calcular la aptitud académica de AyRPC 2026. Las clases dos a doce son las obligatorias.",
+      "approved": false
+    },
+    {
+      "id": "classroom.materials",
+      "text": "Revisá Archivos y los materiales asociados a cada clase. Si todavía no está disponible el recurso, consultá los avisos oficiales del curso.",
+      "approved": false
+    },
+    {
+      "id": "classroom.notifications",
+      "text": "Podés consultar las novedades del Classroom desde Inicio y desde la campanita de notificaciones.",
+      "approved": false
+    },
+    {
+      "id": "classroom.community",
+      "text": "Entrá a Comunidad para abrir un hilo, hacer una consulta o responder publicaciones, respetando las reglas y permisos de la plataforma.",
+      "approved": false
+    },
+    {
+      "id": "classroom.management.withdrawal",
+      "text": "Desde Gestión podés iniciar una solicitud de baja del curso correspondiente. Revisá bien la edición y las consecuencias antes de enviarla.",
+      "approved": false
+    },
+    {
+      "id": "classroom.exampro",
+      "text": "ExamPro es el módulo de evaluaciones. Consultá allí las evaluaciones disponibles y los avisos oficiales sobre el examen final.",
+      "approved": false
+    },
+    {
+      "id": "classroom.management.documents",
+      "text": "Entrá a Gestión para consultar los documentos disponibles de tu cursada. Su habilitación depende de las condiciones académicas y de la edición del curso.",
+      "approved": false
+    }
+  ]
+}
